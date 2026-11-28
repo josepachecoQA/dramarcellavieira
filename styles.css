@@ -402,6 +402,7 @@ section > .container {
     font-size: 1.2rem;
     margin-bottom: var(--spacing-lg);
     max-width: 560px;
+    color: #000;
 }
 
 .hero-cta {

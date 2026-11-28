@@ -31,7 +31,7 @@ describe('Landing page - Dra. Marcella Vieira', () => {
       cy.title().should('eq', 'Dra. Marcella Vieira | Dentista em Camaragibe · CRO-PE 22610');
       cy.get('meta[name="description"]').should('have.attr', 'content').and('have.length.within', 70, 160);
       cy.get('link[rel="canonical"]')
-        .should('have.attr', 'href', 'https://josepachecoqa.github.io/dra-marcella-vieira/');
+        .should('have.attr', 'href', 'https://josepachecoqa.github.io/dramarcellavieira/');
       cy.get('meta[name="viewport"]').should('have.attr', 'content').and('include', 'width=device-width');
     });
 
@@ -65,7 +65,7 @@ describe('Landing page - Dra. Marcella Vieira', () => {
     it('favicon e sitemap estão publicados', () => {
       cy.get('link[rel="icon"]').should('have.attr', 'href', 'favicon.svg');
       cy.request(absoluta('favicon.svg')).its('status').should('eq', 200);
-      cy.request(absoluta('sitemap.xml')).its('body').should('include', '<loc>https://josepachecoqa.github.io/dra-marcella-vieira/</loc>');
+      cy.request(absoluta('sitemap.xml')).its('body').should('include', '<loc>https://josepachecoqa.github.io/dramarcellavieira/</loc>');
     });
   });
 

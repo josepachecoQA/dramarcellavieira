@@ -1,5 +1,5 @@
 {
-  "name": "dra-marcella-vieira",
+  "name": "dramarcellavieira",
   "version": "1.0.0",
   "private": true,
   "description": "Landing page da Dra. Marcella Vieira, cirurgiã-dentista em Camaragibe - PE",
@@ -9,7 +9,7 @@
     "cy:run": "cypress run",
     "test": "start-server-and-test start http://localhost:4173 cy:run",
     "test:headed": "start-server-and-test start http://localhost:4173 \"cypress run --headed --browser chrome\"",
-    "test:prod": "cypress run --config baseUrl=https://josepachecoqa.github.io/dra-marcella-vieira/"
+    "test:prod": "cypress run --config baseUrl=https://josepachecoqa.github.io/dramarcellavieira/"
   },
   "devDependencies": {
     "axe-core": "^4.14.0",
